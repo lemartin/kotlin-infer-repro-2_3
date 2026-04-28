@@ -1,0 +1,1 @@
+rootProject.name = "kotlin-infer-repro-2_3"
